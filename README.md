@@ -11,7 +11,7 @@ Robotics software at the University of Michigan. I work on the **MBot**, the mob
 | Project | What it is |
 |---------|------------|
 | [mbot](https://github.com/Hems-M/mbot) | The MBot website: documentation for the MBot Classic and MBot Omni |
-| [mbot-classic](https://github.com/Hems-M/mbot-classic) | Raspberry Pi image for the MBot Classic: Ubuntu 24.04, ROS 2 Jazzy, built reproducibly in Docker, released as Build-N |
+| [mbot-classic](https://github.com/Hems-M/mbot-classic) | Raspberry Pi image for the MBot Classic: Ubuntu 24.04, ROS 2 Jazzy, built in Docker from scripts, released as Build-N |
 | [mbot-firmware](https://github.com/Hems-M/mbot-firmware) | Raspberry Pi Pico (RP2040) firmware with micro-ROS |
 | [mbot-workspace](https://github.com/Hems-M/mbot-workspace) | The MBot ROS 2 workspace |
 
