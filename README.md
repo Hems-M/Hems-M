@@ -12,13 +12,6 @@ I work on robotics software: firmware for robot controllers, ROS 2, Linux images
 - Navigation: mapping, localization and path planning
 - Tools for running many robots at once: health checks, dashboards, fleet control
 
-### Projects
-
-- [mbot](https://github.com/Hems-M/mbot): documentation website for a teaching robot
-- [mbot-classic](https://github.com/Hems-M/mbot-classic): Raspberry Pi image with Ubuntu and ROS 2
-- [mbot-firmware](https://github.com/Hems-M/mbot-firmware): microcontroller firmware with micro-ROS
-- [mbot-workspace](https://github.com/Hems-M/mbot-workspace): ROS 2 workspace
-
 ### Tools
 
 ![ROS 2](https://img.shields.io/badge/ROS%202-22314E?style=flat-square&logo=ros&logoColor=white)
